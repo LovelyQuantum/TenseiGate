@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a reproducible TenseiGate bug.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only for reproducible TenseiGate bugs. Do not attach or link IPA files, decrypted applications, game assets, accounts, credentials, keys, piracy sources, cheat workflows, or bypass instructions.
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "Example: macOS 15.5"
+    validations:
+      required: true
+  - type: input
+    id: hardware-model
+    attributes:
+      label: Hardware model
+      placeholder: "Example: MacBook Pro M3 Pro"
+    validations:
+      required: true
+  - type: input
+    id: tenseigate-version
+    attributes:
+      label: TenseiGate version or commit
+      placeholder: "Example: main@abcdef0"
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      description: Describe what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Reproduction steps
+      description: Use steps that do not require sharing third-party copyrighted content.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove secrets, account data, copyrighted content, and file names that identify private material.
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Legal and safety boundary
+      options:
+        - label: I did not attach or link IPA files, decrypted applications, game assets, accounts, credentials, keys, piracy sources, cheat workflows, or bypass instructions.
+          required: true

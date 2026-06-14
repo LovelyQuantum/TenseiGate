@@ -1,0 +1,155 @@
+# Local reference material that must not be committed
+ref/
+.VSCodeCounter/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+.TemporaryItems
+.DocumentRevisions-V100
+.com.apple.timemachine.donotpresent
+
+# Finder folder metadata
+*.icloud
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.xcuserdatad
+*.perspectivev3
+*.mode1v3
+*.mode2v3
+*.pbxuser
+
+# Xcode build products
+DerivedData/
+build/
+Build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.xcresult
+*.hmap
+*.ipa.zip
+*.app
+TestResults/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+# Package.resolved is usually committed for applications. Uncomment if this is a library-only repo.
+# Package.resolved
+
+# CocoaPods
+Pods/
+# Podfile.lock is usually committed for applications.
+
+# Carthage
+Carthage/Build/
+
+# Fastlane generated files and secrets
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+*.cer
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Code signing and local credentials
+*.entitlements.local
+*.xcconfig.local
+*.key
+*.pem
+*.p8
+*.p12
+*.certSigningRequest
+.env
+.env.*
+!.env.example
+
+# Logs and diagnostics
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.crash
+*.diag
+
+# Editor and IDE local state
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+
+# Node and frontend tooling
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+dist/
+coverage/
+.nyc_output/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+
+# Python tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Rust, Go, and C/C++ build outputs
+target/
+bin/
+obj/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+tmp/
+temp/
+.tmp/
+.cache/

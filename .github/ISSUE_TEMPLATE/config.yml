@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy
+    url: https://github.com/LovelyQuantum/TenseiGate/blob/main/SECURITY.md
+    about: Read this before requesting a private channel for vulnerability reports.
+  - name: 中文安全政策
+    url: https://github.com/LovelyQuantum/TenseiGate/blob/main/SECURITY.zh-CN.md
+    about: 报告漏洞前请先阅读安全政策。
+  - name: Legal and safety notice
+    url: https://github.com/LovelyQuantum/TenseiGate/blob/main/DISCLAIMER.md
+    about: Read this before opening issues about IPA handling or compatibility.
+  - name: 中文法律与安全声明
+    url: https://github.com/LovelyQuantum/TenseiGate/blob/main/DISCLAIMER.zh-CN.md
+    about: 提交 issue 前请先阅读项目边界说明。
