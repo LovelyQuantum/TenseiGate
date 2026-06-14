@@ -4,7 +4,35 @@
 
 TenseiGate 是一个面向 macOS 的 IPA 处理与游戏兼容工作流项目。项目目标是服务于互操作性研究、保存、迁移，以及用户已被授权使用的应用或游戏的合法使用场景。
 
-本仓库目前处于初始化阶段。
+本仓库目前处于初始化阶段。当前实现是一个原生 macOS SwiftUI 骨架，
+并使用本地 Swift Package 划分领域层、平台层和设计层。
+
+## 系统要求
+
+- Apple Silicon Mac。
+- macOS 15.0 或更高版本。
+- 开发环境建议使用 Xcode 26 或更高版本，以获得 macOS 26 SDK。
+
+TenseiGate 仅面向 `arm64` macOS 构建。macOS 26 及以上默认采用系统
+Liquid Glass 设计语言；macOS 15 到 macOS 25 使用兼容的 material
+fallback。
+
+## 开发
+
+可以用 Xcode 打开 `TenseiGate.xcodeproj`，也可以通过命令行构建：
+
+```sh
+xcodebuild build -scheme TenseiGate -destination 'platform=macOS,arch=arm64'
+```
+
+运行测试：
+
+```sh
+xcodebuild test -scheme TenseiGate -destination 'platform=macOS,arch=arm64'
+swift test --package-path Packages/TenseiModules
+```
+
+项目结构见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
 ## 法律边界
 

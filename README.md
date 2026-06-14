@@ -7,7 +7,36 @@ compatibility workflows. It is intended for interoperability, research,
 preservation, and lawful migration of applications or games that a user is
 already authorized to use.
 
-This repository is in its initial setup stage.
+This repository is in its initial setup stage. The current implementation is a
+native macOS SwiftUI skeleton with local Swift Package modules for the domain,
+platform, and design layers.
+
+## System Requirements
+
+- Apple Silicon Mac.
+- macOS 15.0 or later.
+- Xcode 26 or later for development with the macOS 26 SDK.
+
+TenseiGate is intentionally built for `arm64` macOS only. macOS 26 and later
+use the system Liquid Glass design language by default; macOS 15 through macOS
+25 use compatible material fallbacks.
+
+## Development
+
+Open `TenseiGate.xcodeproj` in Xcode, or build from the command line:
+
+```sh
+xcodebuild build -scheme TenseiGate -destination 'platform=macOS,arch=arm64'
+```
+
+Run tests:
+
+```sh
+xcodebuild test -scheme TenseiGate -destination 'platform=macOS,arch=arm64'
+swift test --package-path Packages/TenseiModules
+```
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the project layout.
 
 ## Legal Boundary
 
